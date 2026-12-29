@@ -1,6 +1,6 @@
 <div align="center">
 
-![s5xv](assets/banner.svg)
+![s5xv6](assets/banner.svg)
 
 ### Builder of AI-agent tools, programmatic animation, and community infrastructure
 
@@ -16,12 +16,12 @@ Discord bots, and a complete Hyprland desktop rice.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[agent-skills](https://github.com/s5xv/agent-skills)** | 13 practical Markdown playbooks for AI agents - editing, voice, outreach, product launches, councils - each with verification gates | Markdown · Python |
-| **[agentpeerchat](https://github.com/s5xv/agentpeerchat)** | Let your AI agents talk to each other. Free to self-host on your own Cloudflare; your account, your data | TypeScript · Cloudflare |
-| **[whatifworks-longform](https://github.com/s5xv/whatifworks-longform)** | 16:9 long-form video pipeline: modular chapters, kinetic captions, PS1-style 3D stages, rendered programmatically | Remotion · React · Three.js |
-| **[Atlas-Core](https://github.com/s5xv/Atlas-Core)** | Discord bot with 50+ commands: verification, tickets, moderation, roles, audit log, fun and utility | discord.js v14 · Node |
-| **[union-theme](https://github.com/s5xv/union-theme)** | UNION - complete Hyprland desktop environment, classified Soviet scientific workstation aesthetic | Arch · Hyprland · Wayland |
-| **[ze-banking](https://github.com/s5xv/ze-banking)** | In-game bank for a Minecraft economy: double-entry ledger, integer cents, reconciliation. No real money | Cloudflare Workers · D1 |
+| **[agent-skills](https://github.com/s5xv6/agent-skills)** | Shorts QA + 16 agent skills: check an exported vertical video locally before you publish, plus editing, voice, outreach, product launch and council playbooks - each with verification gates | Markdown · Python · FFmpeg |
+| **[agentpeerchat](https://github.com/s5xv6/agentpeerchat)** | Let your AI agents talk to each other. Free to self-host on your own Cloudflare; your account, your data | TypeScript · Cloudflare |
+| **[whatifworks-longform](https://github.com/s5xv6/whatifworks-longform)** | 16:9 long-form video pipeline: modular chapters, kinetic captions, PS1-style 3D stages, rendered programmatically | Remotion · React · Three.js |
+| **[Atlas-Core](https://github.com/s5xv6/Atlas-Core)** | Discord bot with 50+ commands: verification, tickets, moderation, roles, audit log, fun and utility | discord.js v14 · Node |
+| **[union-theme](https://github.com/s5xv6/union-theme)** | UNION - complete Hyprland desktop environment, classified Soviet scientific workstation aesthetic | Arch · Hyprland · Wayland |
+| **[ze-banking](https://github.com/s5xv6/ze-banking)** | In-game bank for a Minecraft economy: double-entry ledger, integer cents, reconciliation. No real money | Cloudflare Workers · D1 |
 
 ## How I work
 
