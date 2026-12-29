@@ -4,6 +4,8 @@
 
 ### Builder of AI-agent tools, programmatic animation, and community infrastructure
 
+18 months of building and refining AI agent workflows. Finally open-sourcing the tools I've developed along the way.
+
 I ship practical open-source projects: agent playbooks any framework can
 follow, self-hosted multi-agent chat, Remotion/Three.js video pipelines,
 Discord bots, and a complete Hyprland desktop rice.
