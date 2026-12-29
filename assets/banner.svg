@@ -2,7 +2,7 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071412"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
 <rect width="1200" height="420" rx="28" fill="url(#g)"/>
 <circle cx="1050" cy="60" r="180" fill="#f59e0b" opacity="0.22"/><circle cx="1120" cy="360" r="130" fill="#f59e0b" opacity="0.14"/>
-<text x="70" y="105" font-family="monospace" font-size="58" font-weight="700" fill="#ffffff">s5xv</text>
+<text x="70" y="105" font-family="monospace" font-size="58" font-weight="700" fill="#ffffff">s5xv6</text>
 <text x="70" y="155" font-family="monospace" font-size="27" fill="#f59e0b">I build tools that make agents and videos do the work</text>
 <text x="70" y="215" font-family="monospace" font-size="25" fill="#d1fae5">▸ AI agent skills · multi-agent chat</text><text x="70" y="257" font-family="monospace" font-size="25" fill="#d1fae5">▸ programmatic animation pipelines</text><text x="70" y="299" font-family="monospace" font-size="25" fill="#d1fae5">▸ Discord bots · Linux rices · ledgers</text>
-<text x="70" y="385" font-family="monospace" font-size="20" fill="#99f6e4">github.com/s5xv · MIT</text></svg>
+<text x="70" y="385" font-family="monospace" font-size="20" fill="#99f6e4">github.com/s5xv6 · MIT</text></svg>
